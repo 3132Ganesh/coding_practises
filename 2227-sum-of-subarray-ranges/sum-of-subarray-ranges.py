@@ -9,7 +9,7 @@ class Solution:
             for j in range(i,n):
                 c_min=min(c_min,nums[j])
                 c_max=max(c_max,nums[j])
-                t+=c_max-c_min
+                t+=abs(c_min-c_max)
         return t
 
 
