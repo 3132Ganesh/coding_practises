@@ -6,6 +6,6 @@ class Solution:
         e=len(f)-k 
         if e<=0:
             return 0
-        c=sorted(f.values())
-        return sum(c[:e])
+        count=sorted(f.values())
+        return sum(count[:e])
         
