@@ -7,8 +7,6 @@ A curated collection of algorithmic problem-solving solutions written in **Pytho
 ## 📊 Repository Overview
 
 - **Language:** Python (100%)
-- **Total Problems Solved:** 34
-- **Sync Tool:** [LeetSync](https://github.com/3132Ganesh/coding_practises)
 - **Author:** [Ganesh Nayak (@3132Ganesh)](https://github.com/3132Ganesh)
 
 ---
